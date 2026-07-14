@@ -11,7 +11,10 @@ That trajectory led me deep into **Civil Air Patrol (CAP)** emergency services a
 ## 🌌 Project Constellation
 An interactive map of my TAK / Civil Air Patrol project ecosystem — every plugin, integration, and server, and how they connect.
 
-### ▶ **[Explore the live constellation →](https://jpat-12.github.io/portfolio/)**
+[![Project Constellation — 46 repositories across 8 systems](https://raw.githubusercontent.com/jpat-12/portfolio/main/preview.gif)](https://jpat-12.github.io/portfolio/)
+
+### ▶ **[Explore the live, interactive version →](https://jpat-12.github.io/portfolio/)**
+*(GitHub can't run scripts in a README, so this is a preview — click it to drag, filter, and inspect every node.)*
 
 ---
 
