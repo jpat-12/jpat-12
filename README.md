@@ -8,6 +8,13 @@ That trajectory led me deep into **Civil Air Patrol (CAP)** emergency services a
 
 ---
 
+## 🌌 Project Constellation
+An interactive map of my TAK / Civil Air Patrol project ecosystem — every plugin, integration, and server, and how they connect.
+
+### ▶ **[Explore the live constellation →](https://jpat-12.github.io/portfolio/)**
+
+---
+
 ## 🧭 Training & Doctrine Development
 Designed and implemented **Search & Rescue (SAR)** and **Disaster Response** training curricula used to prepare teams for real-world emergency operations.
 
