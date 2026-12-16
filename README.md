@@ -1,38 +1,35 @@
 <!--
-  Brand note: every color on this page comes from one accent (ACCENT=1F6FEB) and one
-  dark base (BASE=0D1117). When the brand palette is settled, find/replace those two hex
-  values and the whole README follows.
+  Brand: "Counsel & Circuit". Navy 13233A (base), Brass B08A2E (accent), Parchment E9E3D6 (light ground / text on navy),
+  Muted 4E525A, Slate blue 2C4A6E. Header art lives in assets/header.svg.
 -->
 
 <div align="center">
 
-# Jonathan Pattara
+<a href="https://jonathan.pattara.us"><img src="assets/header.svg" alt="Jonathan Pattara. Infrastructure, with judgment." width="100%" /></a>
 
-**Mission systems · Network & security · Offline-first situational awareness**
+I work where networks meet governance: building offline-first mission systems for
+search and rescue, and asking first whether a system should exist, then how it stays secure.
 
-I build tools that keep search-and-rescue and disaster-response teams connected
-when the internet isn't there.
-
-[![Website](https://img.shields.io/badge/jonathan.pattara.us-1F6FEB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jonathan.pattara.us)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1F6FEB?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jonathan-pattara)
-[![Instagram](https://img.shields.io/badge/Instagram-1F6FEB?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/vincent.jon.p/)
+[![Website](https://img.shields.io/badge/jonathan.pattara.us-13233A?style=for-the-badge&logo=googlechrome&logoColor=B08A2E&labelColor=13233A)](https://jonathan.pattara.us)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-2C4A6E?style=for-the-badge&logo=linkedin&logoColor=E9E3D6)](https://www.linkedin.com/in/jonathan-pattara)
+[![Instagram](https://img.shields.io/badge/Instagram-2C4A6E?style=for-the-badge&logo=instagram&logoColor=E9E3D6)](https://www.instagram.com/vincent.jon.p/)
 
 </div>
 
 ---
 
-### 👋 About me
+### About
 
-- 🎓 **Liberty University** — B.S. Information Technology, *Data Networking & Security*, Minor in *Pre-Law*
-- 🛰️ **Civil Air Patrol, Illinois Wing** — I design the TAK (Team Awareness Kit) tooling, servers and training behind our emergency-services operations
-- 🔧 Built my first computer at 12 and never stopped taking systems apart to see how they work
-- 🎯 Looking for work in **network engineering, security architecture and mission systems**, especially government and defense-adjacent infrastructure
+- **Liberty University** — B.S. Information Technology, *Data Networking & Security*, Minor in *Pre-Law*
+- **Civil Air Patrol, Illinois Wing** — I design the TAK (Team Awareness Kit) tooling, servers and training behind our emergency-services operations
+- Built my first computer at 12 and never stopped taking systems apart to see how they work
+- Looking for work in **network engineering, security architecture and mission systems**, especially government and defense-adjacent infrastructure
 
-I care about the same four things in every project: **offline resilience, secure communications, data integrity and operator usability.**
+Four principles carry through every project: **offline resilience, secure communications, data integrity and operator usability.** Technical decisions in emergency response carry operational and ethical weight, and I design with both in mind.
 
 ---
 
-### 🌌 Project Constellation
+### Project Constellation
 
 Everything I've built for TAK and Civil Air Patrol, and how it connects: plugins, integrations and servers, on one interactive map.
 
@@ -42,17 +39,17 @@ Everything I've built for TAK and Civil Air Patrol, and how it connects: plugins
 
 ---
 
-### 🧭 What I work on
+### What I build, and why
 
 | | |
 |---|---|
-| 🧠 **TACTICS** | An offline-first mission-management platform (server, ATAK client and WMIRS ingest) that replaces spreadsheet-run missions with a local command-and-tracking server. |
-| 🖥️ **VISTA** | *Visual Information Streaming for Tactical Analysis.* A self-contained situational-awareness kit I architected after DAART was retired, built from existing field kits and custom tooling. |
-| 📹 **ICU video** | Live tactical video (RTSP / RTMP / HLS) streamed onto the map across ATAK, WinTAK and VISTA. |
-| 🗺️ **TAK ⇄ Esri** | Pipelines that bring Survey123, QuickCapture and ArcGIS feature services into TAK in real time. |
-| 📚 **Training & doctrine** | Search-and-rescue and disaster-response curricula used to prepare CAP teams for real operations. |
+| **TACTICS** | Missions shouldn't depend on spreadsheets or an internet connection. An offline-first mission-management platform (server, ATAK client and WMIRS ingest) running entirely on local hardware. |
+| **VISTA** | When DAART was retired, teams still needed eyes on the scene. *Visual Information Streaming for Tactical Analysis* is a self-contained situational-awareness kit built from existing field kits and custom tooling. |
+| **ICU video** | Live tactical video (RTSP / RTMP / HLS) streamed onto the map across ATAK, WinTAK and VISTA. |
+| **TAK ⇄ Esri** | Pipelines that bring Survey123, QuickCapture and ArcGIS feature services into TAK in real time. |
+| **Training & doctrine** | Search-and-rescue and disaster-response curricula used to prepare CAP teams for real operations. |
 
-### 📌 Public projects to start with
+### Public work to start with
 
 - **[ATAK QuickCapture](https://github.com/jpat-12/ATAK-Plugin-QuickCapture)** — ArcGIS QuickCapture button grids inside ATAK
 - **[TAK ⇄ Esri Integration](https://github.com/jpat-12/TeamAwearnessKit-Esri-Integration)** — a Survey123-to-TAK bridge built on Node-RED
@@ -63,39 +60,40 @@ Everything I've built for TAK and Civil Air Patrol, and how it connects: plugins
 
 ---
 
-### 🧰 Toolkit
+### Toolkit
 
 **Languages** &nbsp;
-![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=1F6FEB)
-![Java](https://img.shields.io/badge/Java-0D1117?style=flat-square&logo=openjdk&logoColor=1F6FEB)
-![C#](https://img.shields.io/badge/C%23-0D1117?style=flat-square&logo=dotnet&logoColor=1F6FEB)
-![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=1F6FEB)
-![PowerShell](https://img.shields.io/badge/PowerShell-0D1117?style=flat-square&logo=powershell&logoColor=1F6FEB)
-![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5&logoColor=1F6FEB)
+![Python](https://img.shields.io/badge/Python-13233A?style=flat-square&logo=python&logoColor=B08A2E)
+![Java](https://img.shields.io/badge/Java-13233A?style=flat-square&logo=openjdk&logoColor=B08A2E)
+![C#](https://img.shields.io/badge/C%23-13233A?style=flat-square&logo=dotnet&logoColor=B08A2E)
+![JavaScript](https://img.shields.io/badge/JavaScript-13233A?style=flat-square&logo=javascript&logoColor=B08A2E)
+![PowerShell](https://img.shields.io/badge/PowerShell-13233A?style=flat-square&logo=powershell&logoColor=B08A2E)
+![HTML5](https://img.shields.io/badge/HTML5-13233A?style=flat-square&logo=html5&logoColor=B08A2E)
 
 **TAK & geospatial** &nbsp;
-![ATAK](https://img.shields.io/badge/ATAK-0D1117?style=flat-square&logo=android&logoColor=1F6FEB)
-![WinTAK](https://img.shields.io/badge/WinTAK-0D1117?style=flat-square&logo=windows&logoColor=1F6FEB)
-![CloudTAK](https://img.shields.io/badge/CloudTAK-0D1117?style=flat-square&logo=icloud&logoColor=1F6FEB)
-![ArcGIS](https://img.shields.io/badge/ArcGIS%20%2F%20Survey123-0D1117?style=flat-square&logo=arcgis&logoColor=1F6FEB)
-![Node-RED](https://img.shields.io/badge/Node--RED-0D1117?style=flat-square&logo=nodered&logoColor=1F6FEB)
+![ATAK](https://img.shields.io/badge/ATAK-13233A?style=flat-square&logo=android&logoColor=B08A2E)
+![WinTAK](https://img.shields.io/badge/WinTAK-13233A?style=flat-square&logo=windows&logoColor=B08A2E)
+![CloudTAK](https://img.shields.io/badge/CloudTAK-13233A?style=flat-square&logo=icloud&logoColor=B08A2E)
+![ArcGIS](https://img.shields.io/badge/ArcGIS%20%2F%20Survey123-13233A?style=flat-square&logo=arcgis&logoColor=B08A2E)
+![Node-RED](https://img.shields.io/badge/Node--RED-13233A?style=flat-square&logo=nodered&logoColor=B08A2E)
 
 **Infrastructure** &nbsp;
-![Linux](https://img.shields.io/badge/Linux-0D1117?style=flat-square&logo=linux&logoColor=1F6FEB)
-![Docker](https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=1F6FEB)
-![Nginx](https://img.shields.io/badge/Nginx-0D1117?style=flat-square&logo=nginx&logoColor=1F6FEB)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square&logo=postgresql&logoColor=1F6FEB)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-0D1117?style=flat-square&logo=raspberrypi&logoColor=1F6FEB)
-![AWS](https://img.shields.io/badge/AWS-0D1117?style=flat-square&logo=amazonwebservices&logoColor=1F6FEB)
-![Azure](https://img.shields.io/badge/Azure-0D1117?style=flat-square&logo=microsoftazure&logoColor=1F6FEB)
+![Linux](https://img.shields.io/badge/Linux-13233A?style=flat-square&logo=linux&logoColor=B08A2E)
+![Docker](https://img.shields.io/badge/Docker-13233A?style=flat-square&logo=docker&logoColor=B08A2E)
+![Nginx](https://img.shields.io/badge/Nginx-13233A?style=flat-square&logo=nginx&logoColor=B08A2E)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-13233A?style=flat-square&logo=postgresql&logoColor=B08A2E)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-13233A?style=flat-square&logo=raspberrypi&logoColor=B08A2E)
+![AWS](https://img.shields.io/badge/AWS-13233A?style=flat-square&logo=amazonwebservices&logoColor=B08A2E)
+![Azure](https://img.shields.io/badge/Azure-13233A?style=flat-square&logo=microsoftazure&logoColor=B08A2E)
 
 ---
 
 <div align="center">
 
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=jpat-12&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=1F6FEB&icon_color=1F6FEB&text_color=C9D1D9" alt="GitHub stats" />
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jpat-12&layout=compact&hide_border=true&bg_color=0D1117&title_color=1F6FEB&text_color=C9D1D9" alt="Top languages" />
+<img height="150" src="https://github-readme-stats.vercel.app/api?username=jpat-12&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=13233A&title_color=B08A2E&icon_color=B08A2E&text_color=E9E3D6" alt="GitHub stats" />
+<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jpat-12&layout=compact&hide_border=true&bg_color=13233A&title_color=B08A2E&text_color=E9E3D6" alt="Top languages" />
 
-**More about me, beyond the code → [jonathan.pattara.us](https://jonathan.pattara.us)**
+<sub><code>JONATHAN.PATTARA.US</code></sub><br/>
+**[The full story, beyond the code →](https://jonathan.pattara.us)**
 
 </div>
