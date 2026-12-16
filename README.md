@@ -19,7 +19,7 @@ search and rescue, and asking first whether a system should exist, then how it s
 
 ### About
 
-- **Liberty University** — B.S. Information Technology, *Data Networking & Security*, Minor in *Pre-Law*
+- **Liberty University** — B.S. Information Technology, *Data Networking & Security*
 - **Civil Air Patrol, Illinois Wing** — I design the TAK (Team Awareness Kit) tooling, servers and training behind our emergency-services operations
 - Built my first computer at 12 and never stopped taking systems apart to see how they work
 - Looking for work in **network engineering, security architecture and mission systems**, especially government and defense-adjacent infrastructure
