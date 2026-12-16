@@ -43,7 +43,6 @@ Everything I've built for TAK and Civil Air Patrol, and how it connects: plugins
 
 | | |
 |---|---|
-| **TACTICS** | Missions shouldn't depend on spreadsheets or an internet connection. An offline-first mission-management platform (server, ATAK client and WMIRS ingest) running entirely on local hardware. |
 | **VISTA** | When DAART was retired, teams still needed eyes on the scene. *Visual Information Streaming for Tactical Analysis* is a self-contained situational-awareness kit built from existing field kits and custom tooling. |
 | **ICU video** | Live tactical video (RTSP / RTMP / HLS) streamed onto the map across ATAK, WinTAK and VISTA. |
 | **TAK ⇄ Esri** | Pipelines that bring Survey123, QuickCapture and ArcGIS feature services into TAK in real time. |
