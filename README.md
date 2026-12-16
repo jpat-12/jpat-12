@@ -32,7 +32,7 @@ Four principles carry through every project: **offline resilience, secure commun
 
 Everything I've built for TAK and Civil Air Patrol, and how it connects: plugins, integrations and servers, on one interactive map.
 
-[![Project Constellation](https://raw.githubusercontent.com/jpat-12/portfolio/main/preview.gif)](https://jpat-12.github.io/portfolio/)
+[![Project Constellation](assets/constellation.gif)](https://jpat-12.github.io/portfolio/)
 
 **[▶ Explore the live map](https://jpat-12.github.io/portfolio/)** · **[Read it as a list](https://github.com/jpat-12/portfolio/blob/main/PORTFOLIO.md)**
 
