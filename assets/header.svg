@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Jonathan Pattara. Infrastructure, with judgment.">
+  <rect width="1200" height="300" fill="#13233A"/>
+  <line x1="80" y1="250" x2="1120" y2="250" stroke="#B08A2E" stroke-width="1" opacity="0.6"/>
+  <!-- JP monogram: navy circle, thin brass inner ring -->
+  <g transform="translate(170 140)">
+    <circle r="78" fill="#13233A" stroke="#2C4A6E" stroke-width="2"/>
+    <circle r="68" fill="none" stroke="#B08A2E" stroke-width="1.5"/>
+    <text y="18" text-anchor="middle" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="56" fill="#E9E3D6" letter-spacing="2">JP</text>
+  </g>
+  <text x="300" y="118" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="15" fill="#B08A2E" letter-spacing="4">NETWORKS · SECURITY · GOVERNANCE</text>
+  <text x="298" y="178" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="60" fill="#E9E3D6">Jonathan Pattara</text>
+  <text x="300" y="218" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-style="italic" font-size="26" fill="#BFB8A8">Infrastructure, with judgment.</text>
+</svg>
