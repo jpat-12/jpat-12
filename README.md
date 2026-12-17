@@ -12,7 +12,6 @@ search and rescue, and asking first whether a system should exist, then how it s
 
 [![Website](https://img.shields.io/badge/jonathan.pattara.us-13233A?style=for-the-badge&logo=googlechrome&logoColor=B08A2E&labelColor=13233A)](https://jonathan.pattara.us)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-2C4A6E?style=for-the-badge&logo=linkedin&logoColor=E9E3D6)](https://www.linkedin.com/in/jonathan-pattara)
-[![Instagram](https://img.shields.io/badge/Instagram-2C4A6E?style=for-the-badge&logo=instagram&logoColor=E9E3D6)](https://www.instagram.com/vincent.jon.p/)
 
 </div>
 
