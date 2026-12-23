@@ -49,11 +49,17 @@ Everything I've built for TAK and Civil Air Patrol, and how it connects: plugins
 
 ### Public work to start with
 
+New here? TAK is a family of map apps that show a team where everyone is. Each project below has a guide that starts from zero.
+
+- **[FeatureLink](https://github.com/jpat-12/TAK-PluginSuite-FeatureLink)** — ArcGIS feature layers in TAK, with positions and points written back
+- **[ATAK-ICU](https://github.com/jpat-12/TAK-PluginSuite-ATAK_ICU)** — live video from a phone's camera, on the team's map
+- **[Aleph for TAK](https://github.com/jpat-12/TAK-PluginSuite-Aleph)** — draw an area and get an offline map package of it (early)
+- **[TAK Plugin UI Builder](https://jpat-12.github.io/TAK-Plugin-UI-Builder/)** — design a TAK plugin's screens in your browser, no code
 - **[ATAK QuickCapture](https://github.com/jpat-12/ATAK-Plugin-QuickCapture)** — ArcGIS QuickCapture button grids inside ATAK
 - **[TAK ⇄ Esri Integration](https://github.com/jpat-12/TeamAwearnessKit-Esri-Integration)** — a Survey123-to-TAK bridge built on Node-RED
-- **[EFJohnson 5112](https://github.com/jpat-12/ATAK-Plugin_EFJohnson)** — Cursor-on-Target position reports over VHF P25 radio
-- **[ImageFolderSync](https://github.com/jpat-12/WinTAK_Plugin-ImageFolderSync)** — drops geotagged photos from a folder onto the WinTAK map
-- **[CloudTAK Plugin Development](https://github.com/jpat-12/CloudTAK-Plugin_Development)** — a guide and scaffold for building CloudTAK plugins
+- **[EFJohnson 5112](https://github.com/jpat-12/ATAK-Plugin-EFJohnson)** — position reports over VHF P25 radio (in development, simulated radio so far)
+- **[ImageFolderSync](https://github.com/jpat-12/WinTAK-Plugin-ImageFolderSync)** — drops geotagged photos from a folder onto the WinTAK map
+- **[CloudTAK Plugin Development](https://github.com/jpat-12/CloudTAK-Plugin-Development)** — a guide and scaffold for building CloudTAK plugins
 - **[TAK-ICONS](https://github.com/jpat-12/TAK-ICONS)** — CAP incident and user icon sets
 
 ---
