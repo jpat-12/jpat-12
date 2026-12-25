@@ -42,8 +42,8 @@ Everything I've built for TAK and Civil Air Patrol, and how it connects: plugins
 
 | | |
 |---|---|
-| **VISTA** | When DAART was retired, teams still needed eyes on the scene. *Visual Information Streaming for Tactical Analysis* is a self-contained situational-awareness kit built from existing field kits and custom tooling. |
-| **ICU video** | Live tactical video (RTSP / RTMP / HLS) streamed onto the map across ATAK, WinTAK and VISTA. |
+| **ORIEL** | When DAART was retired, teams still needed eyes on the scene. ORIEL is a self-contained situational-awareness kit built from existing field kits and custom tooling. |
+| **ICU video** | Live tactical video (RTSP / RTMP / HLS) streamed onto the map across ATAK, WinTAK and ORIEL. |
 | **TAK ⇄ Esri** | Pipelines that bring Survey123, QuickCapture and ArcGIS feature services into TAK in real time. |
 | **Training & doctrine** | Search-and-rescue and disaster-response curricula used to prepare CAP teams for real operations. |
 
