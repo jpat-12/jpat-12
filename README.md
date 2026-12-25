@@ -7,8 +7,11 @@
 
 <a href="https://jonathan.pattara.us"><img src="assets/header.svg" alt="Jonathan Pattara. Infrastructure, with judgment." width="100%" /></a>
 
-I work where networks meet governance: building offline-first mission systems for
-search and rescue, and asking first whether a system should exist, then how it stays secure.
+I build plugins, servers and training for TAK, the map apps that show a rescue team where everyone is.
+Most of it is for search and rescue with Civil Air Patrol's Illinois Wing, and it is made to keep working when the network drops.
+I ask first whether a system should exist, then how it stays secure.
+
+**Currently working on** (December 2026): new releases of [FeatureLink](https://github.com/jpat-12/TAK-PluginSuite-FeatureLink) and [ATAK ICU](https://github.com/jpat-12/TAK-PluginSuite-ATAK_ICU).
 
 [![Website](https://img.shields.io/badge/jonathan.pattara.us-13233A?style=for-the-badge&logo=googlechrome&logoColor=B08A2E&labelColor=13233A)](https://jonathan.pattara.us)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-2C4A6E?style=for-the-badge&logo=linkedin&logoColor=E9E3D6)](https://www.linkedin.com/in/jonathan-pattara)
