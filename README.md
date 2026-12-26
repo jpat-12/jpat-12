@@ -67,6 +67,13 @@ New here? TAK is a family of map apps that show a team where everyone is. Each p
 
 ---
 
+### Talks
+
+- **CivTAK 2026**: panel on using AI-assisted development to get better tools to public-safety professionals faster
+- **CivTAK 2026**: session on bringing ArcGIS Feature Services into Cursor on Target
+
+---
+
 ### Toolkit
 
 **Languages** &nbsp;
